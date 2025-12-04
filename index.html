@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Список задач</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Список задач</h1>
+    <div class="filters">
+      <input type="text" id="search" placeholder="Пошук задач..." />
+      <select id="statusFilter">
+        <option value="all">Всі</option>
+        <option value="done">Виконані</option>
+        <option value="pending">Невиконані</option>
+      </select>
+    </div>
+    <div class="task-list"></div>
+    <script type="module" src="./indexPage.js"></script>
+  </body>
+</html>
